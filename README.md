@@ -11,6 +11,8 @@ This repository primarily focuses on **image, video, and 3D-based try-on models 
 **If you're interested in VTON or find this repo helpful, please 🌟star  and  👀 watch it !**
 
 ## Image-based Models
+- **[2026-12-09]** [Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation](https://arxiv.org/abs/2612.14561) **(arXiv)** [![Star](https://img.shields.io/github/stars/JingVIPLab/Morph-VTON.svg?style=social&label=Star)](https://github.com/JingVIPLab/Morph-VTON)
+- **[2026-11-27]** [FameVTON: Fine-Detail Adaptation for Mask-Free Editing in Virtual Try-On](https://famevton.github.io/) **(WACV 2027)** [Weights](https://huggingface.co/PAIR/FameVTON)
 - **[2026-11-09]** [DSR-Tryon: Dual-Scale Semantic Reasoning for Versatile and Coherent Virtual Try-On](https://doi.org/10.1145/3767308.3835735) **(ACMMM 2026)** [Weights](https://huggingface.co/plwang/DSR-Tryon)
 - **[2026-07-24]** [Layering Virtual Try-On](https://arxiv.org/abs/2607.22924) **(ECCV 2026)** [![Star](https://img.shields.io/github/stars/ChuenFung/Layering-Virtual-Try-On.svg?style=social&label=Star)](https://github.com/ChuenFung/Layering-Virtual-Try-On)
 - **[2026-07-23]** [Oxygen-TryOn: Fashion-Native Foundation Model for Any-item Virtual Try-On](https://arxiv.org/abs/2607.21694) **(arXiv)** [![Star](https://img.shields.io/github/stars/OxygenVision/Oxygen-TryOn.svg?style=social&label=Star)](https://github.com/OxygenVision/Oxygen-TryOn)
@@ -79,6 +81,7 @@ This repository primarily focuses on **image, video, and 3D-based try-on models 
 - **[2023-03-18]** [PL-VTONv2: Limb-Aware Virtual Try-On Network with Progressive Clothing Warping](https://arxiv.org/abs/2503.14074) **(TMM 2023)** [![Star](https://img.shields.io/github/stars/aipixel/PL-VTONv2.svg?style=social&label=Star)](https://github.com/aipixel/PL-VTONv2)
 
 ## Video-based Models
+- **[2026-12-08]** [WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/abs/2612.13700) **(arXiv)** [![Star](https://img.shields.io/github/stars/TaobaoTmall-AlgorithmProducts/WearAct.svg?style=social&label=Star)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct) [Weights](https://huggingface.co/TaobaoTmall-AlgorithmProducts/WearAct-480p)
 - **[2026-09-03]** [BooM-VVT: Boosting Mask-Free Video Virtual Try-On with Image-Level Pseudo Data](https://arxiv.org/abs/2609.04120) **(ACMMM 2026)** [![Star](https://img.shields.io/github/stars/BooMVVT/boomvvt.svg?style=social&label=Star)](https://github.com/BooMVVT/boomvvt)
 - **[2026-06-07]** [OmniTryOn: Video Try-On Anything at Once!](https://arxiv.org/abs/2606.08514) **(arXiv)** [![Star](https://img.shields.io/github/stars/xcltql666/OminTryOn.svg?style=social&label=Star)](https://github.com/xcltql666/OminTryOn)
 - **[2026-05-20]** [iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance](https://arxiv.org/abs/2605.21431) **(ICML 2026)** [Project Page](https://zhengjun-ai.github.io/itryon-page)
@@ -88,7 +91,7 @@ This repository primarily focuses on **image, video, and 3D-based try-on models 
 - **[2025-11-24]** [Eevee: Towards Close-up High-resolution Video-based Virtual Try-on](http://arxiv.org/abs/2511.18957) **(CVPR 2026 Findings)** [![Star](https://img.shields.io/github/stars/AMAP-ML/Eevee.svg?style=social&label=Star)](https://github.com/AMAP-ML/Eevee)
 - **[2025-10-05]** [Once Is Enough: Lightweight DiT-Based Video Virtual Try-On via One-Time Garment Appearance Injection](http://arxiv.org/abs/2510.07654) **(arXiv)**
 - **[2025-09-04]** [Virtual Fitting Room: Generating Arbitrarily Long Videos of Virtual Try-On from a Single Image -- Technical Preview](https://arxiv.org/abs/2509.04450) **(NeurIPS 2025)**
-- **[2025-08-28]** [Dress&Dance: Dress up and Dance as You Like It - Technical Preview](https://arxiv.org/abs/2508.21070) **(arXiv)**
+- **[2025-08-28]** [Dress&Dance: Dress up and Dance as You Like It - Technical Preview](https://arxiv.org/abs/2508.21070) **(WACV 2027)**
 - **[2025-08-04]** [DreamVVT: Mastering Realistic Video Virtual Try-On in the Wild via a Stage-Wise Diffusion Transformer Framework](https://www.arxiv.org/abs/2508.02807) **(arXiv)**  [![Star](https://img.shields.io/github/stars/Virtu-Lab/DreamVVT.svg?style=social&label=Star)](https://github.com/Virtu-Lab/DreamVVT)
 - **[2025-05-28]** [MagicTryOn: Harnessing Diffusion Transformer for Garment-Preserving Video Virtual Try-on](http://arxiv.org/abs/2505.21325) **(arXiv)** [![Star](https://img.shields.io/github/stars/vivoCameraResearch/Magic-TryOn.svg?style=social&label=Star)](https://github.com/vivoCameraResearch/Magic-TryOn/)
 - **[2025-05-22]** [DPIDM: Pursuing Temporal-Consistent Video Virtual Try-On via Dynamic Pose Interaction](http://arxiv.org/abs/2505.16980) **(CVPR 2025)**
