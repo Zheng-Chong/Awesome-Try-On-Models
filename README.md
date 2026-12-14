@@ -82,6 +82,7 @@ This repository primarily focuses on **image, video, and 3D-based try-on models 
 
 ## Video-based Models
 - **[2026-12-08]** [WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On](https://arxiv.org/abs/2612.13700) **(arXiv)** [![Star](https://img.shields.io/github/stars/TaobaoTmall-AlgorithmProducts/WearAct.svg?style=social&label=Star)](https://github.com/TaobaoTmall-AlgorithmProducts/WearAct) [Weights](https://huggingface.co/TaobaoTmall-AlgorithmProducts/WearAct-480p)
+- **[2026-12-06]** [MFKP-VVTO: Mask-Free Video Virtual Try-On via Keyframe Guidance](https://doi.org/10.21203/rs.3.rs-11417454/v1) **(Research Square)** [Code](https://zenodo.org/records/24890686)
 - **[2026-09-03]** [BooM-VVT: Boosting Mask-Free Video Virtual Try-On with Image-Level Pseudo Data](https://arxiv.org/abs/2609.04120) **(ACMMM 2026)** [![Star](https://img.shields.io/github/stars/BooMVVT/boomvvt.svg?style=social&label=Star)](https://github.com/BooMVVT/boomvvt)
 - **[2026-06-07]** [OmniTryOn: Video Try-On Anything at Once!](https://arxiv.org/abs/2606.08514) **(arXiv)** [![Star](https://img.shields.io/github/stars/xcltql666/OminTryOn.svg?style=social&label=Star)](https://github.com/xcltql666/OminTryOn)
 - **[2026-05-20]** [iTryOn: Mastering Interactive Video Virtual Try-On with Spatial-Semantic Guidance](https://arxiv.org/abs/2605.21431) **(ICML 2026)** [Project Page](https://zhengjun-ai.github.io/itryon-page)
